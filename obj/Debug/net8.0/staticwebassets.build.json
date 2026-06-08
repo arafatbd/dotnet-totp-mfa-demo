@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "9qWd6dIxy3785p0A7klLCEzCgLJ7nvpWeTF+aSIueHM=",
+  "Source": "TotpSample",
+  "BasePath": "_content/TotpSample",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
